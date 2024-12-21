@@ -145,3 +145,5 @@ bindsym $mod+$right exec swaymsg focus right && path-to-script
 bindsym $mod+$down exec swaymsg focus down && path-to-script
 bindsym $mod+$up exec swaymsg focus up && path-to-script
 ```
+
+* [hyprfocus](https://github.com/pyt0xic/hyprfocus) - for Hyprland
